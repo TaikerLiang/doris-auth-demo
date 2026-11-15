@@ -1,0 +1,28 @@
+date,item,field,old,new
+2026-11-13,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-11-13,project:takeme2space-moi-1a,norad_ids,,101107
+2026-11-12,project:google-suncatcher-tpu-prototype,norad_ids,100902,
+2026-11-12,project:takeme2space-moi-1a,norad_ids,101107,
+2026-11-11,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-11-10,project:google-suncatcher-tpu-prototype,norad_ids,100902,
+2026-11-09,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-11-08,project:takeme2space-moi-1a,norad_ids,,101107
+2026-11-07,project:takeme2space-moi-1a,norad_ids,101107,
+2026-11-06,project:google-suncatcher-tpu-prototype,norad_ids,100902,
+2026-11-05,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-11-05,project:takeme2space-moi-1a,norad_ids,,101107
+2026-10-31,project:google-suncatcher-tpu-prototype,norad_ids,100902,
+2026-10-31,project:takeme2space-moi-1a,norad_ids,101107,
+2026-10-30,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-10-29,project:google-suncatcher-tpu-prototype,norad_ids,100902,
+2026-10-25,project:takeme2space-moi-1a,norad_ids,,101107
+2026-10-23,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-10-22,project:google-suncatcher-tpu-prototype,norad_ids,100902,
+2026-10-08,project:google-suncatcher-tpu-prototype,norad_ids,,100902
+2026-10-03,project:google-suncatcher-tpu-prototype,status,scheduled,in orbit
+2026-10-03,project:google-suncatcher-tpu-prototype,launch_date_text,"1 Oct 2026 (Transporter-18, window opens 18:18 UTC)","1 Oct 2026, 18:32 UTC (Transporter-18)"
+2026-10-03,project:spacex-starmind-ai1,*,,added
+2026-10-03,project:orbital-inc-100k-filing,*,,added
+2026-10-03,project:takeme2space-moi-1a,*,,added
+2026-10-02,launch:67213393-7983-4c06-8b44-b8c785a5ed79,net,2026-10-01T18:18:00Z,2026-10-01T18:32:00Z
+2026-10-02,launch:67213393-7983-4c06-8b44-b8c785a5ed79,status,Go,Success
